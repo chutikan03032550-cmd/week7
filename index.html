@@ -1,13 +1,23 @@
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BeBe Care</title>
+<meta charset="UTF-8" />
+<title>BeBe Care</title>
 </head>
+
 <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+
+<nav class="flex gap-6 bg-slate-900 p-4 text-white">
+    <a href="#" data-page="home">หน้าแรก</a>
+    <a href="#" data-page="product">สินค้า</a>
+    <a href="#" data-page="cart">รายการสั่งซื้อ</a>
+    <a href="#" data-page="admin">admin</a>
+</nav>
+
+<div id="app" class="p-6"></div>
+
+<script type="module" src="/src/main.js"></script>
+
 </body>
 </html>

@@ -1,22 +1,8 @@
 
-export function cartPage(orders) {
-    let total = 0
-
-    const list = orders.map(item => {
-        total += item.price
-
-        return `
-            <li>
-                ${item.name} ราคา ${item.price} บาท
-            </li>
-        `
-    }).join('')
-
+export function cartPage() {
     return `
-        <header>
-            <h1>BeBe Care</h1>
-            <p>รายการสั่งซื้อ</p>
-        </header>
+        <h1>BeBe Bag</h1>
+        <p>รายการสั่งซื้อ</p>
 
         <nav>
             <button data-page="home">หน้าแรก</button>
@@ -25,14 +11,13 @@ export function cartPage(orders) {
             <button data-page="admin">แอดมิน</button>
         </nav>
 
-        <section>
-            <h2>รายการสินค้าที่เลือก</h2>
+        <h2>ตะกร้าสินค้าของฉัน</h2>
 
-            <ul class="order-list">
-                ${list || '<li>ยังไม่มีรายการสั่งซื้อ</li>'}
-            </ul>
+        <p>กระเป๋าผ้าสีชมพู</p>
+        <p>ราคา 159 บาท</p>
 
-            <h3>รวมทั้งหมด ${total} บาท</h3>
-        </section>
+        <h3>รวมทั้งหมด 159 บาท</h3>
+
+        <button>ยืนยันการสั่งซื้อ</button>
     `
 }

@@ -1,24 +1,19 @@
 
-export function adminPage(products) {
+export function adminPage() {
     return `
-        <header>
-            <h1>BeBe Care</h1>
-            <p>หน้าจัดการร้านค้า</p>
-        </header>
+        <h1>BeBe Bag</h1>
+        <h2>Admin</h2>
 
-        <nav>
-            <button data-page="home">หน้าแรก</button>
-            <button data-page="product">สินค้า</button>
-            <button data-page="cart">รายการสั่งซื้อ</button>
-            <button data-page="admin">แอดมิน</button>
-        </nav>
+        <p>ชื่อสินค้า</p>
+        <input type="text">
 
-        <section>
-            <h2>จัดการสินค้า</h2>
+        <p>ราคา</p>
+        <input type="number">
 
-            ${products.map(p => `
-                <p>${p.name} - ${p.price} บาท</p>
-            `).join('')}
-        </section>
+        <button>เพิ่มสินค้า</button>
+
+        <h3>สินค้า</h3>
+        <p>กระเป๋าสีชมพู</p>
+        <p>กระเป๋าสีดำ</p>
     `
 }

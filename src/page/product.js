@@ -1,56 +1,43 @@
-
 export const products = [
     {
         id: 1,
-        name: 'กระเป๋าผ้าสะพาย',
-        price: 159,
-        image: 'https://placehold.co/300x200/fce4ec/555?text=Tote+Bag'
+        name: 'กระเป๋าผ้าสีชมพู',
+        price: 159
     },
     {
         id: 2,
         name: 'กระเป๋าสะพายข้าง',
-        price: 199,
-        image: 'https://placehold.co/300x200/fce4ec/555?text=Pink+Bag'
+        price: 199
     },
     {
         id: 3,
         name: 'กระเป๋าสีดำ',
-        price: 259,
-        image: 'https://placehold.co/300x200/fce4ec/555?text=Black+Bag'
+        price: 259
     },
     {
         id: 4,
         name: 'กระเป๋ามินิ',
-        price: 189,
-        image: 'https://placehold.co/300x200/fce4ec/555?text=Mini+Bag'
+        price: 189
     }
 ]
 
 export function productPage() {
     return `
-        <header>
-            <h1>BeBe Care</h1>
-            <p>สินค้าของเรา</p>
-        </header>
+        <h1>BeBe Bag</h1>
+        <p>ร้านขายกระเป๋า</p>
 
-        <nav>
-            <button data-page="home">หน้าแรก</button>
-            <button data-page="product">สินค้า</button>
-            <button data-page="cart">รายการสั่งซื้อ</button>
-            <button data-page="admin">แอดมิน</button>
-        </nav>
+        <button>หน้าแรก</button>
+        <button>สินค้า</button>
+        <button>ตะกร้าสินค้า</button>
 
-        <h2 class="title">สินค้าทั้งหมด</h2>
+        <h2>สินค้าของเรา</h2>
 
-        <div class="products">
-            ${products.map(p => `
-                <div class="item">
-                    <img src="${p.image}" alt="${p.name}">
-                    <h3>${p.name}</h3>
-                    <p>ราคา ${p.price} บาท</p>
-                    <button data-buy="${p.id}">สั่งซื้อ</button>
-                </div>
-            `).join('')}
-        </div>
+        ${products.map(p => `
+            <div>
+                <h3>${p.name}</h3>
+                <p>ราคา ${p.price} บาท</p>
+                <button>สั่งซื้อ</button>
+            </div>
+        `).join('')}
     `
 }
