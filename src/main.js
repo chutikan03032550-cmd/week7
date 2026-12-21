@@ -1,7 +1,7 @@
 
 import './style.css'
 
-import { homePage } from './page/home.js'
+import { homepage } from './page/home.js'
 import { productPage } from './page/product.js'
 import { cartPage } from './page/cart.js'
 import { adminPage } from './page/admin.js'
