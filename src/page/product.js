@@ -1,43 +1,24 @@
-export const products = [
-    {
-        id: 1,
-        name: 'กระเป๋าผ้าสีชมพู',
-        price: 159
-    },
-    {
-        id: 2,
-        name: 'กระเป๋าสะพายข้าง',
-        price: 199
-    },
-    {
-        id: 3,
-        name: 'กระเป๋าสีดำ',
-        price: 259
-    },
-    {
-        id: 4,
-        name: 'กระเป๋ามินิ',
-        price: 189
-    }
-]
 
-export function productPage() {
+export function productPage(products) {
     return `
-        <h1>BeBe Bag</h1>
-        <p>ร้านขายกระเป๋า</p>
+        <h1 style="background:pink;padding:15px;">BeBe Bag</h1>
 
-        <button>หน้าแรก</button>
-        <button>สินค้า</button>
-        <button>ตะกร้าสินค้า</button>
+        <button data-page="home">หน้าแรก</button>
+        <button data-page="product">สินค้า</button>
+        <button data-page="cart">ตะกร้า</button>
+        <button data-page="admin">แอดมิน</button>
 
         <h2>สินค้าของเรา</h2>
 
-        ${products.map(p => `
-            <div>
-                <h3>${p.name}</h3>
-                <p>ราคา ${p.price} บาท</p>
-                <button>สั่งซื้อ</button>
-            </div>
-        `).join('')}
+        <div style="display:flex;flex-wrap:wrap;gap:15px;">
+            ${products.map(p => `
+                <div style="background:#ffe4ec;padding:10px;">
+                    <img src="${p.image}" width="150">
+                    <p>${p.name}</p>
+                    <p>${p.price} บาท</p>
+                    <button data-buy="${p.id}">สั่งซื้อ</button>
+                </div>
+            `).join('')}
+        </div>
     `
 }
