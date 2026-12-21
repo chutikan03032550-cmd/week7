@@ -1,17 +1,11 @@
-
 export function homePage() {
-    return `
-        <h1 style="background:pink;padding:15px;">BeBe Bag</h1>
-
-        <button data-page="home">หน้าแรก</button>
-        <button data-page="product">สินค้า</button>
-        <button data-page="cart">ตะกร้า</button>
-        <button data-page="admin">แอดมิน</button>
-
-        <h2>ยินดีต้อนรับ</h2>
-        <p>ร้านขายกระเป๋าของเรา</p>
-        <p>มีกระเป๋าสวย ๆ ให้เลือกซื้อ</p>
-
-        <button data-page="product">เลือกซื้อสินค้า</button>
-    `
-}
+return `
+<div style="background:pink;text-align:center;padding:20px">
+<h1>BeBe Bag</h1>
+<p>ร้านขายกระเป๋า</p>
+<img src="https://placehold.co/150x120">
+<br>
+<button data-page="product">ดูสินค้า</button>
+<button data-page="cart">ตะกร้า</button>
+</div>
+`}
