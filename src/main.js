@@ -1,10 +1,10 @@
 
 import './style.css'
 
-import { homePage } from './pages/home.js'
-import { productPage } from './pages/product.js'
-import { cartPage } from './pages/cart.js'
-import { adminPage } from './pages/admin.js'
+import { homePage } from './page/home.js'
+import { productPage } from './page/product.js'
+import { cartPage } from './page/cart.js'
+import { adminPage } from './page/admin.js'
 
 let app = document.querySelector('#app')
 
