@@ -1,15 +1,24 @@
-import './style.css'
-import { homepage } from './pages/home.js'
-import { profilepage } from './pages/profile.js'
-function render() {
-const path = window.location.pathname // ลิงก์จริง เช่น "/profile"
-console.log(path)
-if (path === '/') {
-homepage()
-} else if (path === '/profile') {
-profilepage()
-} else {
-document.querySelector('#app').innerHTML = '<h1>ไม่พบหน้า</h1>'
+
+export function adminPage(products) {
+    return `
+        <header>
+            <h1>BeBe Care</h1>
+            <p>หน้าจัดการร้านค้า</p>
+        </header>
+
+        <nav>
+            <button data-page="home">หน้าแรก</button>
+            <button data-page="product">สินค้า</button>
+            <button data-page="cart">รายการสั่งซื้อ</button>
+            <button data-page="admin">แอดมิน</button>
+        </nav>
+
+        <section>
+            <h2>จัดการสินค้า</h2>
+
+            ${products.map(p => `
+                <p>${p.name} - ${p.price} บาท</p>
+            `).join('')}
+        </section>
+    `
 }
-}
-render()
